@@ -1,0 +1,77 @@
+{
+  "referenceDate": "2026-12-18",
+  "items": [
+    {
+      "label": "Professional services",
+      "amount": 1450,
+      "weight": 5,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "essential"
+    },
+    {
+      "label": "Transfer of remains",
+      "amount": 320,
+      "weight": 4,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "essential"
+    },
+    {
+      "label": "Casket (mid-range)",
+      "amount": 2600,
+      "weight": 3,
+      "done": true,
+      "flag": true,
+      "days": 0,
+      "group": "optional"
+    },
+    {
+      "label": "Embalming",
+      "amount": 780,
+      "weight": 2,
+      "done": false,
+      "flag": true,
+      "days": 0,
+      "group": "optional"
+    },
+    {
+      "label": "Flowers package",
+      "amount": 420,
+      "weight": 1,
+      "done": false,
+      "flag": true,
+      "days": 0,
+      "group": "optional"
+    },
+    {
+      "label": "Death certificates (5 copies)",
+      "amount": 125,
+      "weight": 4,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "essential"
+    },
+    {
+      "label": "Cemetery opening fee",
+      "amount": 950,
+      "weight": 5,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "essential"
+    },
+    {
+      "label": "Memorial video",
+      "amount": 300,
+      "weight": 1,
+      "done": false,
+      "flag": true,
+      "days": 0,
+      "group": "optional"
+    }
+  ]
+}
